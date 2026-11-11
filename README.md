@@ -17,7 +17,7 @@ Users should be able to view the optimal layout for the section depending on the
 ### Links
 
 - Solution URL: https://github.com/delfinjfb/testimonials-grid-section
-- Live Site URL: LIVE_URL
+- Live Site URL: https://testimonials-grid-section-ivory-six.vercel.app
 
 ## My process
 
